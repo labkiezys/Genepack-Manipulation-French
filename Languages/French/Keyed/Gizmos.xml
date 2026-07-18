@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GenepackManipulationInProgress>Une manipulation est déjà en cours</GenepackManipulationInProgress>
+  <GenepackManipulationPruneGizmoLabel>Élaguer</GenepackManipulationPruneGizmoLabel>
+  <GenepackManipulationPruneGizmoDesc>Retirer un ou plusieurs gènes choisis aléatoirement d’un génopack.</GenepackManipulationPruneGizmoDesc>
+  <GenepackManipulationSplitGizmoLabel>Scinder</GenepackManipulationSplitGizmoLabel>
+  <GenepackManipulationSplitGizmoDesc>Scinder un génopack en deux génopacks.</GenepackManipulationSplitGizmoDesc>
+  <GenepackManipulationMuliGizmoLabel>Manipuler le génopack…</GenepackManipulationMuliGizmoLabel>
+  <GenepackManipulationMuliGizmoDesc>Choisir une manipulation à effectuer sur le génopack.</GenepackManipulationMuliGizmoDesc>
+  <GenepackManipulationCancelGizmoLabel>Annuler la manipulation</GenepackManipulationCancelGizmoLabel>
+  <GenepackManipulationCancelGizmoDesc>Annuler la manipulation du génopack en cours.</GenepackManipulationCancelGizmoDesc>
+  <GenepackManipulationCancelGizmoMessage>Manipulation du génopack annulée.</GenepackManipulationCancelGizmoMessage>
+</LanguageData>

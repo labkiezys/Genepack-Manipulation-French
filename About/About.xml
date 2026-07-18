@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Genepack Manipulation - Traduction française</name>
+  <author>Kiezys</author>
+  <packageId>kiezys.genepackmanipulation.fr</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>Traduction française complète de Genepack Manipulation.</description>
+  <modDependencies>
+    <li>
+      <packageId>SamV522.GenepackManipulation</packageId>
+      <displayName>Genepack Manipulation</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3591464323</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>SamV522.GenepackManipulation</li>
+  </loadAfter>
+</ModMetaData>

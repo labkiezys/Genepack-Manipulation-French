@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GenePruning.label>élagage génétique</GenePruning.label>
+  <GenePruning.description>Retirer les gènes indésirables des génopacks. Nécessite des médicaments ultratechnologiques.</GenePruning.description>
+  <GenePruning.generalRules.rulesStrings.0>subject->élagage génétique</GenePruning.generalRules.rulesStrings.0>
+  <GenePruning.generalRules.rulesStrings.1>subject_story->a soigneusement retiré des séquences instables d’un génopack rudimentaire</GenePruning.generalRules.rulesStrings.1>
+  <GenePruning.generalRules.rulesStrings.2>subject_story->a expérimenté des techniques de séquençage rudimentaires</GenePruning.generalRules.rulesStrings.2>
+  <GenePruning.generalRules.rulesStrings.3>subject_story->a observé l’instabilité des gènes de niveau archite lors d’un élagage simple</GenePruning.generalRules.rulesStrings.3>
+  <GenePruning.generalRules.rulesStrings.4>subject_story->a retiré les gènes indésirables d’un génopack fragile</GenePruning.generalRules.rulesStrings.4>
+  <GenePruning.generalRules.rulesStrings.5>subject_gerund->élagage de génopacks</GenePruning.generalRules.rulesStrings.5>
+  <GeneSplitting.label>scission génétique</GeneSplitting.label>
+  <GeneSplitting.description>Extraire des gènes d’un génopack pour les placer dans un nouveau génopack. Nécessite des médicaments ultratechnologiques.</GeneSplitting.description>
+  <GeneSplitting.generalRules.rulesStrings.0>subject->manipulation génétique</GeneSplitting.generalRules.rulesStrings.0>
+  <GeneSplitting.generalRules.rulesStrings.1>subject_story->a soigneusement séparé des gènes tout en préservant les délicates séquences archites</GeneSplitting.generalRules.rulesStrings.1>
+  <GeneSplitting.generalRules.rulesStrings.2>subject_story->a utilisé des méthodes de manipulation avancées pour isoler précisément des gènes</GeneSplitting.generalRules.rulesStrings.2>
+  <GeneSplitting.generalRules.rulesStrings.3>subject_story->a réussi à scinder des génopacks contenant plusieurs gènes avec un minimum de pertes</GeneSplitting.generalRules.rulesStrings.3>
+  <GeneSplitting.generalRules.rulesStrings.4>subject_story->a maîtrisé des séquences de manipulation de gènes archites grâce à des enzymes de séquençage avancées</GeneSplitting.generalRules.rulesStrings.4>
+  <GeneSplitting.generalRules.rulesStrings.5>subject_gerund->raffinage de génopacks</GeneSplitting.generalRules.rulesStrings.5>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Prune.name>Élaguer</Prune.name>
+  <Prune.gizmoDescription>Retirer un ou plusieurs gènes choisis aléatoirement d’un génopack.</Prune.gizmoDescription>
+  <Prune.verb>élaguer</Prune.verb>
+  <Prune.gerund>Élagage</Prune.gerund>
+  <Split.name>Scinder</Split.name>
+  <Split.gizmoDescription>Scinder un génopack en deux génopacks.</Split.gizmoDescription>
+  <Split.verb>scinder</Split.verb>
+  <Split.gerund>Scission</Split.gerund>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GenepackManipulationSelect>Sélectionnez un génopack à {0}</GenepackManipulationSelect>
+  <GenepackManipulationPleaseSelect>Veuillez d’abord sélectionner un génopack.</GenepackManipulationPleaseSelect>
+  <GenepackManipulationStart>Commencer : {0}</GenepackManipulationStart>
+  <GenepackManipulationOnCooldown>Le génopack sélectionné est en délai de récupération pour encore {0} h.</GenepackManipulationOnCooldown>
+</LanguageData>

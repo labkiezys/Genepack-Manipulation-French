@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GenepackManipulationSuccessful>Manipulation du génopack réussie : {0}.</GenepackManipulationSuccessful>
+  <GenepackManipulationPrune>Élaguer</GenepackManipulationPrune>
+  <GenepackManipulationPruneVerb>élaguer</GenepackManipulationPruneVerb>
+  <GenepackManipulationPruneGerund>élagage</GenepackManipulationPruneGerund>
+  <GenepackManipulationSplit>Scinder</GenepackManipulationSplit>
+  <GenepackManipulationSplitVerb>scinder</GenepackManipulationSplitVerb>
+  <GenepackManipulationSplitGerund>scission</GenepackManipulationSplitGerund>
+</LanguageData>
