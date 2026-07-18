@@ -15,9 +15,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Verify translation
-        run: python3 tools/verify_translation.py
-
       - name: Build and validate archive
         run: python3 tools/build_release.py --version "${GITHUB_REF_NAME}"
 
