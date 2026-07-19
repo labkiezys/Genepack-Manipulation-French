@@ -22,18 +22,19 @@ def parse_args() -> argparse.Namespace:
 
 
 def manifest() -> list[Path]:
-    files = [ROOT / "About" / "About.xml"]
+    files = [ROOT / "About" / "About.xml", ROOT / "About" / "Preview.png"]
     files.extend(sorted((ROOT / "Languages" / "French").rglob("*.xml")))
     return files
 
 
 def validate(files: list[Path]) -> None:
-    if len(files) != 9:
-        raise ValueError(f"9 fichiers XML attendus, {len(files)} trouvés")
+    if len(files) != 10:
+        raise ValueError(f"10 fichiers attendus, {len(files)} trouvés")
     for path in files:
-        if path.is_symlink() or ROOT not in path.resolve().parents:
+        if path.is_symlink() or not path.is_file() or ROOT not in path.resolve().parents:
             raise ValueError(f"Chemin non sûr : {path}")
-        ET.parse(path)
+        if path.suffix == ".xml":
+            ET.parse(path)
     about = ET.parse(ROOT / "About" / "About.xml").getroot()
     if about.findtext("packageId") != EXPECTED_PACKAGE:
         raise ValueError("packageId inattendu")
