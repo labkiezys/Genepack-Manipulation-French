@@ -1,15 +1,24 @@
+![Aperçu de Genepack Manipulation — traduction française](About/Preview.png)
+
+> [!WARNING]
+> Le mod est encore en développement. Testez les nouvelles versions sur une copie de sauvegarde et signalez les anomalies rencontrées en jeu.
+
 # Genepack Manipulation — Traduction française
 
-Traduction française complète de **Genepack Manipulation** pour RimWorld 1.6.
+Traduction française de **Genepack Manipulation** pour RimWorld 1.6.
 
-## Ordre de chargement
+## Prérequis
 
-1. Harmony
-2. Genepack Manipulation
-3. Genepack Manipulation - Traduction française
+- RimWorld 1.6 avec le DLC Biotech
+- [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)
+- [Genepack Manipulation](https://steamcommunity.com/sharedfiles/filedetails/?id=3591464323)
 
-Le mod de traduction ne contient aucun code et ne modifie aucune sauvegarde.
+## Installation
 
-## Organisation du projet
+1. Téléchargez la dernière archive depuis les [releases GitHub](https://github.com/labkiezys/Genepack-Manipulation-French/releases/latest).
+2. Extrayez le dossier dans le répertoire `Mods` de RimWorld.
+3. Activez d'abord **Genepack Manipulation**, puis **Genepack Manipulation — Traduction française**.
 
-La copie du mod original utilisée pour produire et vérifier la traduction est archivée dans `source-mods/3591464323`. Ce dossier de travail est exclu du dépôt Git et des archives distribuées.
+## Signaler un problème
+
+Indiquez le texte concerné, le contexte en jeu et, si possible, joignez une capture d'écran.
